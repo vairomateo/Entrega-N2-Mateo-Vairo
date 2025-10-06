@@ -1,0 +1,97 @@
+/* GENERAL */
+*{
+    margin: 0; /* Quita los márgenes por defecto */
+    padding: 0; /* Quita el padding por defecto */
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+  flex: 1; /* ocupa el espacio restante y empuja el footer al final */
+}
+
+/* MENU */
+.producto img {
+    width: 100%;
+    height: auto;
+    border-radius: .5rem;
+    transition: transform 0.3s ease;
+}
+
+.producto img:hover,
+.producto img:focus {
+    transform: scale(1.05);
+} 
+
+.footer__link {
+    color: inherit;              
+    text-decoration: none;
+}
+
+.footer__link:hover {
+    color: #000;                  
+    text-decoration: underline;
+}
+
+
+/* Ajuste de encabezado en pantallas pequeñas */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+
+/* CONTACTO */
+/* Suaviza el foco de los campos */
+form .form-control:focus{
+    border-color: black;
+}  
+
+/* Botón hover */
+.btn-dark:hover{
+    background-color: #333;
+}
+
+.btn-dark{
+    font-family: sans-serif;
+}
+
+.form-control{
+    border-color: #00000062;
+}
+
+/* DUDAS */
+.duda {
+    padding: 1rem;          /* espacio interno */
+    border: 1px solid #dee2e6; /* un borde sutil como los de Bootstrap */
+    border-radius: .5rem;   /* esquinas redondeadas */
+    margin-bottom: 1rem;    /* separación entre preguntas */
+    background-color: #f8f9fa; /* gris clarito estilo Bootstrap */
+    transition: background-color 0.3s ease;
+}
+
+.duda:hover {
+    background-color: #e9ecef; /* un gris un poco más oscuro al pasar el mouse */
+}
+
+.duda__summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.pagos__icons{
+    margin-top: 10px; /* Espacio superior */
+    display: flex; /* Flex para alinear íconos */
+    justify-content: center; /* Centra horizontalmente */
+    gap: 20px; /* Espacio entre íconos */
+    height: 30px;
+}
+
